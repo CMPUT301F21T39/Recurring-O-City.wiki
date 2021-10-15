@@ -4,4 +4,4 @@ Welcome to the Recurring-O-City wiki!
 
 1. Product Backlog
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-3. Object-Oriented Analysis
+3. [Object-Oriented Analysis](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Object-Oriented-Analysis)
