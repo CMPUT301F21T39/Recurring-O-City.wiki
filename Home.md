@@ -25,4 +25,5 @@ Welcome to the Recurring-O-City wiki!
 **Appendix**
 
 [Glossary of Backlog Items](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Glossary-of-Backlog-Terms)
+
 [Group Discussion Logs](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Discussion-Log)
