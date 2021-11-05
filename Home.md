@@ -1,6 +1,6 @@
 Welcome to the Recurring-O-City wiki!
 
-**Project Part 3 -- Half-Way Checkpoint
+**Project Part 3 -- Half-Way Checkpoint**
 
 **Project Part 2 -- Preparation**
 
