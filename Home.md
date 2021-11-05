@@ -8,4 +8,5 @@ Welcome to the Recurring-O-City wiki!
 
 
 **General Workflow**
+
 [Timeline/Work Schedule](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Timeline-Work-Schedule)
