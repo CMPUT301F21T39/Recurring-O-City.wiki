@@ -5,6 +5,9 @@ Welcome to the Recurring-O-City wiki!
 * Addressing Part 2 Feedback:
   * Clearly denoted risk, and made backlog generally more specific.
   * Using Github wiki to keep track of the group discussions.
+* [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20CARDS.PNG)
+* [Revised User Storyboard](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/User%20Interface%20and%20Storyboard%20(Revised).png)
 
 ***
 
