@@ -1,5 +1,7 @@
 Welcome to the Recurring-O-City wiki!
 
+**Project Part 3 -- Half-Way Checkpoint
+
 **Project Part 2 -- Preparation**
 
 1. [Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
