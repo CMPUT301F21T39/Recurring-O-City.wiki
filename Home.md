@@ -1,5 +1,7 @@
 Welcome to the Recurring-O-City wiki!
 
+***
+
 **Project Part 3 -- Half-Way Checkpoint**
 
 * Addressing Part 2 Feedback:
