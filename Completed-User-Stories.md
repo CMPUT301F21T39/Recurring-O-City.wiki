@@ -27,6 +27,3 @@
 
 * US 02.06.01: "As a doer, I want to delete a habit event of mine."
   * Habit event object can now be deleted.
-
-* US 03.01.01: "As a doer, I want to be uniquely identifiable in the system."
-  * Unique signup profile can be created using email and password.
