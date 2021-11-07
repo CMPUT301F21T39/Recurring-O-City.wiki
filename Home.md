@@ -9,6 +9,7 @@ Welcome to the Recurring-O-City wiki!
   * Using Github wiki to keep track of the group discussions.
 * [Prototype Code base](https://github.com/CMPUT301F21T39/Recurring-O-City)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20CARDS.PNG)
+* [UML](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/UML.png)
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
 * [Completed User Stories](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Completed-User-Stories)
 * [Revised User Storyboard & User Interface Mockup](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/User%20Interface%20and%20Storyboard%20(Revised).png)
