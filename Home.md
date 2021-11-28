@@ -4,14 +4,14 @@ Welcome to the Recurring-O-City wiki!
 
 **Project Part 4 -- Final Checkpoint**
 
-* **Addressing Part 3 Feedback:**
+* _Addressing Part 3 Feedback:_
 * [Prototype Code Base](https://github.com/CMPUT301F21T39/Recurring-O-City)
-* **Javadoc Documentation**
-* **Test Cases**
-* **Object-Oriented Analysis**
+* _Javadoc Documentation_
+* _Test Cases_
+* _Object-Oriented Analysis_
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
-* **Final Updated User Storyboard**
-* **Reviews**
+* _Final Updated User Storyboard_
+* _Reviews_
 
 ***
 
