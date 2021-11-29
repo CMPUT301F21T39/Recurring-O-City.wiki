@@ -10,6 +10,7 @@ Welcome to the Recurring-O-City wiki!
 * _Javadoc Documentation_
 * _Test Cases_
 * _Object-Oriented Analysis_
+  * _UML Diagram_
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
 * _Final Updated User Storyboard_
 * Reviews
