@@ -68,6 +68,7 @@
 
 * US 05.03.01: _"As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow."_
   * Using the "You Follow" menu in side tab, a user can see who they are following, and by clicking on that user's name, see their public habits.
+  * Visual indicators are still work in progress.
 
 * US 06.01.01: _"As a doer, I want a habit event to have an optional location to record where it happened."_
   * Location functionality has been implemented. User can now mark a location and save it to the habit event.
