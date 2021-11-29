@@ -13,7 +13,7 @@ Welcome to the Recurring-O-City wiki!
   * [CRC Cards](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20Card%20-%20Part%204.png)
   * [UML](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/UML.png)
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
-* _Final Updated User Storyboard_
+* [Final Updated User Storyboard](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/User%20Interface%20and%20StoryBoard%20_ver3.png)
 * Reviews
   * [Completed user stories, and their current state](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Completed-User-Stories)
 
