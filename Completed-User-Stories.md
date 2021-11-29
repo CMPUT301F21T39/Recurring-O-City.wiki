@@ -1,3 +1,5 @@
+**Part 3 -- Half-way Checkpoint**
+
 * US 01.01.01: _"As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private."_
   * Created Habit object.
 
@@ -21,9 +23,46 @@
   * Habit event contains Optional comments, with 20 character limit.
   * However, with Edit fragment function not implemented, no way to set it yet.
 
-* US 02.04.01: "As a doer, I want to view a given habit event and all its available details."
+* US 02.04.01: _"As a doer, I want to view a given habit event and all its available details."_
   * Habit event's detail, including some details of the habit itself where event was made from, can be seen.
   * Still need to implement photograph and map function for the habit event details.
 
-* US 02.06.01: "As a doer, I want to delete a habit event of mine."
+* US 02.06.01: _"As a doer, I want to delete a habit event of mine."_
   * Habit event object can now be deleted.
+
+***
+
+**Part 4 -- Final Checkpoint**
+
+* US 01.04.01: _"As a doer, I want to edit the details of a habit of mine."_
+  * User can edit every details (title, reason, repeat frequency, date, etc.) associated with each habit.
+
+* US 01.07.01: _"As a doer, I want to see what habits I need to do today."_
+  * Habits that need to be completed today will be shown in "today" tab of the main menu
+  * Once habit is checked off from the "today" tab, corresponding habit event will be generated in "event" tab.
+  * Un-checking the habit from "today" tab will remove the generated habit event from "event" tab.
+
+* US 02.05.01: _"As a doer, I want to edit the details of a habit event of mine."_
+  * User can edit the comment (up to 20 characters limit), photo, and location of the habit event.
+
+* US 03.01.01: _"As a doer, I want to be uniquely identifiable in the system."_
+  * Each user is stored separately in the Firebase database.
+  * Habits, and habit events are tied to each user.
+
+* US 05.01.01: _"As a doer, I want to ask another doer to follow all their public habits."_
+  * Using the "Send Request" menu in side tab, user can send follow request to another user using their email address.
+
+* US 05.02.01: _"As a doer, I want to grant or deny another doer permission to follow all my public habits."_
+  * Using the "Following Request" menu in side tab, a user can grant them or deny any pending follow request.
+  * Followers of the user can be identified from the "Follow You" menu in side tab.
+
+* US 05.03.01: _"As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow."_
+  * Using the "You Follow" menu in side tab, a user can see who they are following, and by clicking on that user's name, see their public habits.
+
+* US 06.01.01: _"As a doer, I want a habit event to have an optional location to record where it happened."_
+  * Location functionality, using Google Play Service and Google Map, has been implemented.
+  * Using the marker and/or search address bar on the bottom of the map, new location can be recorded.
+  * Pressing "Save" button on the edit habit event dialogue will save the new location.
+
+* US 06.01.02: _"As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location."_
+  * When no previous coordinate is available, user's device location is used as the default coordinate of the map and the marker.
