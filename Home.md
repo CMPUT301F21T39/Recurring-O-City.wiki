@@ -9,8 +9,8 @@ Welcome to the Recurring-O-City wiki!
 * [Prototype Code Base](https://github.com/CMPUT301F21T39/Recurring-O-City)
 * _Javadoc Documentation_
 * _Test Cases_
-* _Object-Oriented Analysis_
-  * 
+* Object-Oriented Analysis
+  * [CRC Cards](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20Card%20-%20Part%204.png)
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
 * _Final Updated User Storyboard_
 * Reviews
