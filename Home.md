@@ -11,6 +11,7 @@ Welcome to the Recurring-O-City wiki!
 * _Test Cases_
 * Object-Oriented Analysis
   * [CRC Cards](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20Card%20-%20Part%204.png)
+  * [UML](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/UML.png)
 * [Updated Product Backlog](https://github.com/CMPUT301F21T39/Recurring-O-City/projects/1)
 * _Final Updated User Storyboard_
 * Reviews
