@@ -8,6 +8,7 @@
 
 * US 01.05.01: "As a doer, I want to delete a habit of mine, and any corresponding habit events."
   * Habit can now be deleted.
+  * **[UPDATE]** Once a habit is deleted, all event generated from that habit will also be deleted.
 
 * US 01.06.01: _"As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters."_
   * Char limit for habit title and habit reason implemented.
@@ -18,14 +19,17 @@
 * US 02.01.01: _"As a doer, I want to denote a habit event when I have done a habit as planned."_
   * Created object for the Habit Events.
   * Still need to implement functionalities for camera and map.
+  * **[UPDATE]** Map & Photo functionality has been implemented.
 
 * US 02.02.01: _"As a doer, I want a habit event to have an optional comment of up to 20 characters."_
   * Habit event contains Optional comments, with 20 character limit.
   * However, with Edit fragment function not implemented, no way to set it yet.
+  * **[UPDATE]** Edit habit fragment has been implemented.
 
 * US 02.04.01: _"As a doer, I want to view a given habit event and all its available details."_
   * Habit event's detail, including some details of the habit itself where event was made from, can be seen.
   * Still need to implement photograph and map function for the habit event details.
+  * **[UPDATE]** Map & Photo functionality has been implemented.
 
 * US 02.06.01: _"As a doer, I want to delete a habit event of mine."_
   * Habit event object can now be deleted.
@@ -41,6 +45,12 @@
   * Habits that need to be completed today will be shown in "today" tab of the main menu
   * Once habit is checked off from the "today" tab, corresponding habit event will be generated in "event" tab.
   * Un-checking the habit from "today" tab will remove the generated habit event from "event" tab.
+
+* US 02.03.01: _"As a doer, I want a habit event to have an optional photograph to record what happened."_
+  * Photo can now be saved on the habit event.
+
+* US 02.03.02: _"As a doer, I want the photograph for a habit event to be taken with the camera within the app."_
+  * Using the camera button on the edit habit event dialog will bring up a camera, which user can use to take a photograph.
 
 * US 02.05.01: _"As a doer, I want to edit the details of a habit event of mine."_
   * User can edit the comment (up to 20 characters limit), photo, and location of the habit event.
@@ -60,9 +70,7 @@
   * Using the "You Follow" menu in side tab, a user can see who they are following, and by clicking on that user's name, see their public habits.
 
 * US 06.01.01: _"As a doer, I want a habit event to have an optional location to record where it happened."_
-  * Location functionality, using Google Play Service and Google Map, has been implemented.
-  * Using the marker and/or search address bar on the bottom of the map, new location can be recorded.
-  * Pressing "Save" button on the edit habit event dialogue will save the new location.
+  * Location functionality has been implemented. User can now mark a location and save it to the habit event.
 
 * US 06.01.02: _"As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location."_
   * When no previous coordinate is available, user's device location is used as the default coordinate of the map and the marker.
