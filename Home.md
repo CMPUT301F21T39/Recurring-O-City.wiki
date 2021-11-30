@@ -17,6 +17,7 @@ Welcome to the Recurring-O-City wiki!
 * [Final Updated User Storyboard](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/User%20Interface%20and%20StoryBoard%20_ver3.png)
 * Reviews
   * [Completed user stories, and their current state](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Completed-User-Stories)
+  * [Group Discussion Log](https://github.com/CMPUT301F21T39/Recurring-O-City/wiki/Discussion-Log)
 
 ***
 
