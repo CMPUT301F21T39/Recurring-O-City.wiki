@@ -1,5 +1,3 @@
-***
-
 **Part 4 -- Final Checkpoint**
 
 * US 01.04.01: _"As a doer, I want to edit the details of a habit of mine."_
