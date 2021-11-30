@@ -44,7 +44,7 @@ Keeping the track of group meetings where all members were present, either onlin
     * US 05.02.01 - Priority 2, High risk
     * US 05.03.01 - Priority 2, High risk
     * US 06.01.01 - Priority 1, High risk
-    * US 06.02.01 - Priority 1, High risk
+    * US 06.01.02 - Priority 1, High risk
 
 ***
 
