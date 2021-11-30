@@ -21,7 +21,7 @@ Keeping the track of group meetings where all members were present, either onlin
     * 1~2 hrs.
     * Group meeting to assign the work for the final checkpoint.
   * **User Stories Completed:**
-    * US 01.09.01 (Partial) - Priority 2
+    * US 01.09.01 (Partial) - Priority 2, Low risk
     * US 02.01.01 - Priority 5, Low risk
     * US 02.02.01 - Priority 3, Medium risk
     * US 02.04.01 - Priority 5, Low risk
