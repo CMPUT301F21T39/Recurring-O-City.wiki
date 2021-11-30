@@ -35,7 +35,7 @@ Keeping the track of group meetings where all members were present, either onlin
     * ~1 hr.
     * Reflection of what has been done over the week, and what still needs to be done before final checkpoint.
   * **2021-11-26 ~ 2021-11-29:**
-    * Work for the final checkpoint. Troubleshooting in groups, and discussion of user story implementation details throughout the weekend.
+    * Troubleshooting in groups, and discussion of user story implementation details.
   * **User Stories Completed:**
     * US 02.03.01 - Priority 3, Medium risk
     * US 02.03.02 - Priority 1, High risk
