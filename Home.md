@@ -6,6 +6,7 @@ Welcome to the Recurring-O-City wiki!
 
 * Addressing Part 3 Feedback:
   * Backlog has been updated.
+  * UML diagram has been remade.
 * [Prototype Code Base](https://github.com/CMPUT301F21T39/Recurring-O-City)
 * _Javadoc Documentation_
 * _Test Cases_
