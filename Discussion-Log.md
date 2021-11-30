@@ -8,15 +8,15 @@ Keeping the track of group meetings where all members were present, either onlin
   * **2021-11-12:**
     * ~1 hr.
     * Discussion on what user story should be prioritized, dividing workload for polishing the application in preparation for the final checkpoint.
-  * **2021-11-17:**
-    * ~1 hr.
-    * Short group meeting before the project demo, reflecting what's been done and what needs to be done.
   * **User Stories Completed:**
     * US 01.04.01 - Priority 5, Low risk
     * US 01.07.01 - Priority 3, Medium risk
     * US 01.05.01 - Priority 4, Low risk
 
 * **Week of Nov. 15 - Nov. 21:**
+  * **2021-11-17:**
+    * ~1 hr.
+    * Short group meeting before the project demo, reflecting what's been done and what needs to be done.
   * **2021-11-18:**
     * 1~2 hrs.
     * Group meeting to assign the work for the final checkpoint.
