@@ -10,8 +10,8 @@ Keeping the track of group meetings where all members were present, either onlin
     * Discussion on what user story should be prioritized, dividing workload for polishing the application in preparation for the final checkpoint.
   * **User Stories Completed:**
     * US 01.04.01 - Priority 5, Low risk
-    * US 01.07.01 - Priority 3, Medium risk
     * US 01.05.01 - Priority 4, Low risk
+    * US 01.07.01 - Priority 3, Medium risk
 
 * **Week of Nov. 15 - Nov. 21:**
   * **2021-11-17:**
@@ -25,7 +25,6 @@ Keeping the track of group meetings where all members were present, either onlin
     * US 02.01.01 - Priority 5, Low risk
     * US 02.02.01 - Priority 3, Medium risk
     * US 02.04.01 - Priority 5, Low risk
-    * US 02.06.01 - Priority 4, Low risk
 
 * **Week of Nov. 22 - Final Checkpoint:**
   * **2021-11-24:**
