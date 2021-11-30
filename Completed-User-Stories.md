@@ -45,6 +45,10 @@
 * US 01.01.01: _"As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private."_
   * Created Habit object.
 
+* US 01.02.01: _"As a doer, I want a habit to have a plan for what days of the week it should regularly occur."_
+  * Created the repeat frequency attribute on the Firebase habit documents.
+  * Repeat frequency can be set (by days), and number of recurrences for each habit can also be set.
+
 * US 01.03.01: "As a doer, I want to view a given habit and its details."
   * Detail of each habit object, including reason, date, repeat, can be seen.
 
