@@ -11,6 +11,7 @@
   * Habits that need to be completed today will be shown in "today" tab of the main menu
   * Once habit is checked off from the "today" tab, corresponding habit event will be generated in "event" tab.
   * Un-checking the habit from "today" tab will remove the generated habit event from "event" tab.
+  * Depending on the repeat frequency of a habit (US 01.02.01), same habit can recur on specific day of the week.
 
 * US 02.03.01: _"As a doer, I want a habit event to have an optional photograph to record what happened."_
   * Photo can now be saved on the habit event.
