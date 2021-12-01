@@ -1,7 +1,6 @@
 **Part 4 -- Final Checkpoint**
 
 * US 01.02.01: _"As a doer, I want a habit to have a plan for what days of the week it should regularly occur."_
-  * Partially implemented.
   * Created the repeat frequency attribute on the Firebase habit documents.
   * Repeat frequency can be set (by days), and number of recurrences for each habit can also be set.
 
@@ -9,7 +8,6 @@
   * User can edit every details (title, reason, repeat frequency, date, etc.) associated with each habit.
 
 * US 01.07.01: _"As a doer, I want to see what habits I need to do today."_
-  * Partially implemented.
   * Habits that need to be completed today will be shown in "today" tab of the main menu
   * Once habit is checked off from the "today" tab, corresponding habit event will be generated in "event" tab.
   * Un-checking the habit from "today" tab will remove the generated habit event from "event" tab.
