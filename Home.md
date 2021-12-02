@@ -8,8 +8,7 @@ Welcome to the Recurring-O-City wiki!
   * Backlog has been updated.
   * UML diagram has been remade.
 * [Prototype Code Base](https://github.com/CMPUT301F21T39/Recurring-O-City)
-* _Javadoc Documentation_
-* _Test Cases_
+* [Test Cases](https://github.com/CMPUT301F21T39/Recurring-O-City/tree/main/app/src/androidTest/java/com/example/recurring_o_city)
 * Object-Oriented Analysis
   * [CRC Cards](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/CRC%20Card%20-%20Part%204.png)
   * [UML](https://github.com/CMPUT301F21T39/Recurring-O-City/blob/main/doc/UML.png)
