@@ -7,6 +7,7 @@ Welcome to the Recurring-O-City wiki!
 * Addressing Part 3 Feedback:
   * Backlog has been updated.
   * UML diagram has been remade.
+  * Some test cases added, javadoc comments added.
 * [Prototype Code Base](https://github.com/CMPUT301F21T39/Recurring-O-City)
 * [Test Cases](https://github.com/CMPUT301F21T39/Recurring-O-City/tree/main/app/src/androidTest/java/com/example/recurring_o_city)
 * Object-Oriented Analysis
