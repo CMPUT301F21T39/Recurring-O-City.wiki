@@ -36,6 +36,7 @@ Keeping the track of group meetings where all members were present, either onlin
   * **2021-11-26 ~ 2021-11-29:**
     * Troubleshooting in groups, and discussion of user story implementation details.
   * **User Stories Completed:**
+    * US 01.09.01 - Priority 2, Medium risk
     * US 02.03.01 - Priority 3, Medium risk
     * US 02.03.02 - Priority 1, High risk
     * US 02.05.01 - Priority 5, Medium risk
