@@ -13,6 +13,10 @@
   * Un-checking the habit from "today" tab will remove the generated habit event from "event" tab.
   * Depending on the repeat frequency of a habit (US 01.02.01), same habit can recur on specific day of the week.
 
+* US 01.09.01: _"As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time."_
+  * User may set habit to repeat weekly during add habit or edit habit activity.
+  * The progress of habit is shown as number of completed habits / total number of repeat set by user.
+
 * US 02.03.01: _"As a doer, I want a habit event to have an optional photograph to record what happened."_
   * Photo can now be saved on the habit event.
 
@@ -35,7 +39,7 @@
 
 * US 05.03.01: _"As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow."_
   * Using the "You Follow" menu in side tab, a user can see who they are following, and by clicking on that user's name, see their public habits.
-  * Visual indicators are still work in progress.
+  * Visual indicator work similarly to US 01.09.01, where progress is calculated by numbers of habit completed / numbers of total repeat set by user.
 
 * US 06.01.01: _"As a doer, I want a habit event to have an optional location to record where it happened."_
   * Location functionality has been implemented. User can now mark a location and save it to the habit event.
